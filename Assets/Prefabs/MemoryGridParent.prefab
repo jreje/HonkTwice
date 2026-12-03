@@ -1,0 +1,206 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6339467159953657427
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4890451502065615195}
+  - component: {fileID: 9107419722135927858}
+  - component: {fileID: 6908185165376679991}
+  m_Layer: 0
+  m_Name: MemoryGrid (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4890451502065615195
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6339467159953657427}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -10.098711, y: 7.78, z: -47.44874}
+  m_LocalScale: {x: 3, y: 3, z: 3}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 563029293579185615}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9107419722135927858
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6339467159953657427}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: caf62ac59a3504f36905d288c954b981, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MemoryGrid
+  tilePrefab: {fileID: 8488177807961552915, guid: 2d6b8ce9a56b1490ea9a538d84468c4c, type: 3}
+  rows: 3
+  columns: 3
+  spacing: 0.25
+  buildOnStart: 1
+  pairFaces:
+  - name: Toothbrush
+    image: {fileID: 2800000, guid: 95c7597183b7c4465b9d5e022157c09d, type: 3}
+    sound: {fileID: 0}
+  - name: ChristmasTree
+    image: {fileID: 2800000, guid: 6cf0a9768a3424a2c9f6ecc7df0615f3, type: 3}
+    sound: {fileID: 0}
+  - name: Smile
+    image: {fileID: 2800000, guid: 5e24aed32b8c14dd3bd314de97f8d124, type: 3}
+    sound: {fileID: 0}
+  - name: Socks
+    image: {fileID: 2800000, guid: 9a9ebdedf41564f94baec693ba02240f, type: 3}
+    sound: {fileID: 0}
+  oddTileFace:
+    name: Car
+    image: {fileID: 2800000, guid: e8ca0631dfcd644ea8e26fbe9361e397, type: 3}
+    sound: {fileID: 0}
+  onGridBuilt:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &6908185165376679991
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6339467159953657427}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19c6f13107e0b4246ae5a0b92dbaa6bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MemoryGameController
+  maxMistakes: 3
+  mismatchRevealTime: 1
+  reshuffleOnFail: 1
+  onMatch:
+    m_PersistentCalls:
+      m_Calls: []
+  onMismatch:
+    m_PersistentCalls:
+      m_Calls: []
+  onSolved:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
+        m_MethodName: Win
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  onFailed:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!1 &6438996622796346077
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 563029293579185615}
+  m_Layer: 0
+  m_Name: MemoryGridParent
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &563029293579185615
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6438996622796346077}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 28.89871, y: 0, z: 149.57874}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4890451502065615195}
+  - {fileID: 4943308022365372549}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &6211518342945305629
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 563029293579185615}
+    m_Modifications:
+    - target: {fileID: 1344772477405803672, guid: 2d6b8ce9a56b1490ea9a538d84468c4c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -5.724821
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344772477405803672, guid: 2d6b8ce9a56b1490ea9a538d84468c4c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344772477405803672, guid: 2d6b8ce9a56b1490ea9a538d84468c4c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -27.982079
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344772477405803672, guid: 2d6b8ce9a56b1490ea9a538d84468c4c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344772477405803672, guid: 2d6b8ce9a56b1490ea9a538d84468c4c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344772477405803672, guid: 2d6b8ce9a56b1490ea9a538d84468c4c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344772477405803672, guid: 2d6b8ce9a56b1490ea9a538d84468c4c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344772477405803672, guid: 2d6b8ce9a56b1490ea9a538d84468c4c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344772477405803672, guid: 2d6b8ce9a56b1490ea9a538d84468c4c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344772477405803672, guid: 2d6b8ce9a56b1490ea9a538d84468c4c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4245930416531837551, guid: 2d6b8ce9a56b1490ea9a538d84468c4c, type: 3}
+      propertyPath: m_Name
+      value: Tile
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d6b8ce9a56b1490ea9a538d84468c4c, type: 3}
+--- !u!4 &4943308022365372549 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1344772477405803672, guid: 2d6b8ce9a56b1490ea9a538d84468c4c, type: 3}
+  m_PrefabInstance: {fileID: 6211518342945305629}
+  m_PrefabAsset: {fileID: 0}
