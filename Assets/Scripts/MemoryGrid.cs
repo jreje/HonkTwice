@@ -32,7 +32,7 @@ public class MemoryGrid : MonoBehaviour
     [Min(1)] public int columns = 3;
     [Tooltip("Distance between tile centers, in meters.")]
     public float spacing = 0.25f;
-    public bool buildOnStart = true;
+    public bool buildOnStart = false;
 
     [Header("Content")]
     [Tooltip("One entry per pair; each face goes on two tiles. Needs at least (rows*columns)/2 entries.")]
