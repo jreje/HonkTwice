@@ -32,7 +32,7 @@ public class MemoryGrid : MonoBehaviour
     [Min(1)] public int columns = 3;
     [Tooltip("Distance between tile centers, in meters.")]
     public float spacing = 0.25f;
-    public bool buildOnStart = true;
+    public bool buildOnStart = false;
 
     [Header("Content")]
     [Tooltip("One entry per pair; each face goes on two tiles. Needs at least (rows*columns)/2 entries.")]
@@ -59,7 +59,33 @@ public class MemoryGrid : MonoBehaviour
 
     void Start()
     {
-        if (buildOnStart) BuildGrid();
+        if (buildOnStart)
+        {
+            if (levels.Count > 0) LoadLevel(0);
+            else BuildGrid();
+        }
+    }
+
+    [Header("Levels")]
+    public List<LevelConfig> levels = new List<LevelConfig>();
+    public int CurrentLevel { get; private set; } = -1;
+
+    public void LoadLevel(int index)
+    {
+        if (index < 0 || index >= levels.Count)
+        {
+            Debug.LogError($"{name}: no level at index {index}.", this);
+            return;
+        }
+
+        var cfg = levels[index];
+        rows = cfg.rows;
+        columns = cfg.columns;
+        spacing = cfg.spacing;
+        pairFaces = cfg.pairFaces;
+        oddTileFace = cfg.oddTileFace;
+        CurrentLevel = index;
+        BuildGrid();
     }
 
     /// <summary>Clears any existing tiles and builds a freshly shuffled grid.</summary>

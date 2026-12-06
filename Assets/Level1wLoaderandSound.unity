@@ -2985,6 +2985,10 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
+      propertyPath: buildOnStart
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
       propertyPath: oddTileFace.name
       value: Go
       objectReference: {fileID: 0}
@@ -3072,8 +3076,61 @@ PrefabInstance:
     - {fileID: 8779751963848790825, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5614836688914073607, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 465617954}
+    - targetCorrespondingSourceObject: {fileID: 5614836688914073607, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 465617953}
   m_SourcePrefab: {fileID: 100100000, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
+--- !u!1 &465617952 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5614836688914073607, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
+  m_PrefabInstance: {fileID: 465617951}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &465617953
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 465617952}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97868f401c73e494e9a33e0ea29f648f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GridPlacer
+  head: {fileID: 1422411905}
+  heightOffset: -0.2
+--- !u!114 &465617954
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 465617952}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: caf62ac59a3504f36905d288c954b981, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MemoryGrid
+  tilePrefab: {fileID: 0}
+  rows: 3
+  columns: 3
+  spacing: 0.25
+  buildOnStart: 0
+  pairFaces: []
+  oddTileFace:
+    name: 
+    image: {fileID: 0}
+    sound: {fileID: 0}
+    direction: 0
+  listenerDistance: 1
+  soundDistance: 2
+  onGridBuilt:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &497264604
 GameObject:
   m_ObjectHideFlags: 0
