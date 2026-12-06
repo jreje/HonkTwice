@@ -3916,6 +3916,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 11400000, guid: fc449099214452d49aa2a6a28f0f6c12, type: 2}
     - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
+      propertyPath: 'levels.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: fc449099214452d49aa2a6a28f0f6c12, type: 2}
+    - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
       propertyPath: pairFaces.Array.data[0].name
       value: Car right
       objectReference: {fileID: 0}
