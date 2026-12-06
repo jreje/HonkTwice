@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4d3a993d73936e4682ac2f2b4a2c230, type: 3}
+  m_Name: Level2
+  m_EditorClassIdentifier: Assembly-CSharp::LevelConfig
+  rows: 3
+  columns: 3
+  spacing: 0.22
+  pairFaces:
+  - name: RedCarRight
+    image: {fileID: 2800000, guid: e8ca0631dfcd644ea8e26fbe9361e397, type: 3}
+    sound: {fileID: 8300000, guid: be7f5935b5da145d6b14ea451707e12d, type: 3}
+    direction: 2
+  - name: RedCarLeft
+    image: {fileID: 2800000, guid: e8ca0631dfcd644ea8e26fbe9361e397, type: 3}
+    sound: {fileID: 8300000, guid: be7f5935b5da145d6b14ea451707e12d, type: 3}
+    direction: 1
+  - name: blue car
+    image: {fileID: 2800000, guid: 4b3f24db7aebe4063bf6b359ad8bc64f, type: 3}
+    sound: {fileID: 8300000, guid: be7f5935b5da145d6b14ea451707e12d, type: 3}
+    direction: 0
+  - name: white car
+    image: {fileID: 2800000, guid: 5f1880e40c2254fb39a9f7604f623c7d, type: 3}
+    sound: {fileID: 8300000, guid: be7f5935b5da145d6b14ea451707e12d, type: 3}
+    direction: 0
+  oddTileFace:
+    name: Go
+    image: {fileID: 2800000, guid: e407e06ffe52a4198a556046f4b1d2d1, type: 3}
+    sound: {fileID: 8300000, guid: 49da53248362a492ab70b31eed7f7090, type: 3}
+    direction: 0
+  maxMistakes: 4
