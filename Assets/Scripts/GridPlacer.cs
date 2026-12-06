@@ -24,6 +24,6 @@ public class GridPlacer : MonoBehaviour
         Vector3 pos = head.position + fwd * grid.listenerDistance;
         pos.y = head.position.y + heightOffset;
         transform.SetPositionAndRotation(pos, Quaternion.LookRotation(fwd, Vector3.up));
-        grid.BuildGrid();                  // rebuild so emitters land in the right spots
+        grid.LoadLevel(grid.CurrentLevel < 0 ? 0 : grid.CurrentLevel);
     }
 }
