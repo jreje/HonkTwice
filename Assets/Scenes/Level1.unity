@@ -3841,15 +3841,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 276695854586228377, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
       propertyPath: m_LocalScale.x
-      value: 2
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 276695854586228377, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
       propertyPath: m_LocalScale.y
-      value: 2
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 276695854586228377, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
       propertyPath: m_LocalScale.z
-      value: 2
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 276695854586228377, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3891,6 +3891,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 318235838493934809, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
+      propertyPath: reshuffleOnFail
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
       propertyPath: rows
       value: 3
@@ -3901,12 +3905,28 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
       propertyPath: oddTileFace.name
-      value: Yellow ca
+      value: GO
       objectReference: {fileID: 0}
+    - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
+      propertyPath: levels.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
+      propertyPath: oddTileFace.image
+      value: 
+      objectReference: {fileID: 2800000, guid: e407e06ffe52a4198a556046f4b1d2d1, type: 3}
     - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
       propertyPath: oddTileFace.sound
       value: 
       objectReference: {fileID: 8300000, guid: 49da53248362a492ab70b31eed7f7090, type: 3}
+    - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
+      propertyPath: 'levels.Array.data[0]'
+      value: 
+      objectReference: {fileID: 11400000, guid: d11b466e78984422c943ac7aa0420db0, type: 2}
+    - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
+      propertyPath: 'levels.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 1a443e8179ead41d898c7307d8c50716, type: 2}
     - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
       propertyPath: pairFaces.Array.data[0].name
       value: Car right
@@ -3983,7 +4003,10 @@ PrefabInstance:
     - {fileID: 8779751963848790825, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7384066839245146202, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1501712941}
   m_SourcePrefab: {fileID: 100100000, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
 --- !u!1 &497264604
 GameObject:
@@ -6715,6 +6738,78 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1835685778}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &800211257
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 800211259}
+  - component: {fileID: 800211258}
+  m_Layer: 0
+  m_Name: LaneProgressino
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &800211258
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 800211257}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 692c3676c528b4fc8a6532becfd69082, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LaneProgression
+  grid: {fileID: 1501712940}
+  controller: {fileID: 1501712939}
+  placer: {fileID: 1501712941}
+  head: {fileID: 1422411905}
+  playerRig: {fileID: 2018978654}
+  stops:
+  - hotspot: {fileID: 789489842}
+    teleportInteractable: {fileID: 40921473}
+  - hotspot: {fileID: 1698606608}
+    teleportInteractable: {fileID: 618766910}
+  - hotspot: {fileID: 294940425}
+    teleportInteractable: {fileID: 441048096}
+  - hotspot: {fileID: 1633185310}
+    teleportInteractable: {fileID: 1393599328}
+  initialPlaceDelay: 0.5
+  autoMove: 1
+  moveDelay: 2
+  faceHotspotDirection: 0
+  arriveRadius: 0.75
+  onLevelSolved:
+    m_PersistentCalls:
+      m_Calls: []
+  onMoved:
+    m_PersistentCalls:
+      m_Calls: []
+  onGameWon:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!4 &800211259
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 800211257}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &802345821
 GameObject:
@@ -12308,6 +12403,47 @@ SkinnedMeshRenderer:
     m_Center: {x: -0.009499997, y: 0.01770607, z: -0.0011095628}
     m_Extent: {x: 0.04527676, y: 0.05372102, z: 0.06648618}
   m_DirtyAABB: 0
+--- !u!1 &1501712937 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7384066839245146202, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
+  m_PrefabInstance: {fileID: 465617951}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1501712939 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 318235838493934809, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
+  m_PrefabInstance: {fileID: 465617951}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1501712937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19c6f13107e0b4246ae5a0b92dbaa6bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MemoryGameController
+--- !u!114 &1501712940 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
+  m_PrefabInstance: {fileID: 465617951}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1501712937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: caf62ac59a3504f36905d288c954b981, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MemoryGrid
+--- !u!114 &1501712941
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1501712937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97868f401c73e494e9a33e0ea29f648f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GridPlacer
+  head: {fileID: 1422411905}
+  heightOffset: 0.3
 --- !u!1 &1508416846
 GameObject:
   m_ObjectHideFlags: 0
@@ -17365,3 +17501,4 @@ SceneRoots:
   - {fileID: 271184931}
   - {fileID: 1111616526}
   - {fileID: 988749519}
+  - {fileID: 800211259}
