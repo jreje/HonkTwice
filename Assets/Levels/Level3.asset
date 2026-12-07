@@ -14,8 +14,40 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelConfig
   rows: 4
   columns: 4
-  spacing: 0.25
-  pairFaces: []
+  spacing: 0.22
+  pairFaces:
+  - name: RedCarFront
+    image: {fileID: 2800000, guid: e8ca0631dfcd644ea8e26fbe9361e397, type: 3}
+    sound: {fileID: 8300000, guid: be7f5935b5da145d6b14ea451707e12d, type: 3}
+    direction: 3
+  - name: RedCarBehind
+    image: {fileID: 2800000, guid: e8ca0631dfcd644ea8e26fbe9361e397, type: 3}
+    sound: {fileID: 8300000, guid: be7f5935b5da145d6b14ea451707e12d, type: 3}
+    direction: 4
+  - name: RedCarEngineLeft
+    image: {fileID: 2800000, guid: e8ca0631dfcd644ea8e26fbe9361e397, type: 3}
+    sound: {fileID: 8300000, guid: 89a64aae67a8b4b8b9bd285b2bef0307, type: 3}
+    direction: 1
+  - name: RedCarEngineRight
+    image: {fileID: 2800000, guid: e8ca0631dfcd644ea8e26fbe9361e397, type: 3}
+    sound: {fileID: 8300000, guid: 89a64aae67a8b4b8b9bd285b2bef0307, type: 3}
+    direction: 2
+  - name: semiLeft
+    image: {fileID: 2800000, guid: 1afe6399effb14f298030c863a7d1171, type: 3}
+    sound: {fileID: 8300000, guid: 2df28befd78574db7a2268a4c19ad8b0, type: 3}
+    direction: 0
+  - name: semiRight
+    image: {fileID: 2800000, guid: 1afe6399effb14f298030c863a7d1171, type: 3}
+    sound: {fileID: 8300000, guid: 2df28befd78574db7a2268a4c19ad8b0, type: 3}
+    direction: 0
+  - name: Police
+    image: {fileID: 2800000, guid: 4a8c1f6ab004440929ec212c77e39067, type: 3}
+    sound: {fileID: 8300000, guid: 9e93f0da128d2422d97212ed4f7c8a05, type: 3}
+    direction: 0
+  - name: Pedestrian
+    image: {fileID: 2800000, guid: de2565592b23c4cefbcd1e9b9c20f738, type: 3}
+    sound: {fileID: 8300000, guid: b7087e241afa1466887ddb1248a21cdd, type: 3}
+    direction: 0
   oddTileFace:
     name: 
     image: {fileID: 0}
