@@ -12,10 +12,11 @@ public class GameIntroOutro : MonoBehaviour
 
     bool introActive, outroActive;
 
-    void Start()
+    IEnumerator Start()
     {
         outroPanel.SetActive(false);
         introPanel.SetActive(true);
+        yield return new WaitForSeconds(0.5f);
         PlaceInFront(introPanel.transform);
         introActive = true;
     }
