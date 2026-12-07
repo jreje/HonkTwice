@@ -53,4 +53,4 @@ MonoBehaviour:
     image: {fileID: 2800000, guid: e407e06ffe52a4198a556046f4b1d2d1, type: 3}
     sound: {fileID: 8300000, guid: 49da53248362a492ab70b31eed7f7090, type: 3}
     direction: 0
-  maxMistakes: 4
+  maxMistakes: 6
