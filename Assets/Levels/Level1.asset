@@ -53,4 +53,4 @@ MonoBehaviour:
     image: {fileID: 0}
     sound: {fileID: 0}
     direction: 0
-  maxMistakes: 4
+  maxMistakes: 6
