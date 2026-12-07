@@ -20,6 +20,9 @@ public class MemoryGameController : MonoBehaviour
     bool busy;
     int matchedPairs;
 
+    public bool IsBusy => busy;
+
+
     void Awake()
     {
         grid = GetComponent<MemoryGrid>();
@@ -34,6 +37,11 @@ public class MemoryGameController : MonoBehaviour
 
     public void HandleSelect(TileFlipper t)
     {
+        //debugging
+        Debug.Log($"[MATCH] select {t.name} busy={busy} solved={IsSolved} faceUp={t.IsFaceUp} " +
+              $"matched={t.IsMatched} anim={t.IsAnimating} odd={t.Tile.IsOddTile} mistakes={Mistakes}", t);
+        if (busy || IsSolved || t.IsFaceUp || t.IsMatched || t.IsAnimating) return;
+
         if (busy || IsSolved || t.IsFaceUp || t.IsMatched || t.IsAnimating) return;
         if (t.Tile.IsOddTile) return; // car is locked until all pairs are found
 
@@ -48,6 +56,8 @@ public class MemoryGameController : MonoBehaviour
     {
         busy = true;
         yield return new WaitForSeconds(b.flipDuration);
+        //debugging
+        Debug.Log($"[MATCH] resolve start {a.name} vs {b.name}");
 
         if (grid.IsMatch(a.Tile, b.Tile))
         {
@@ -80,6 +90,7 @@ public class MemoryGameController : MonoBehaviour
                 }
             }
         }
+        Debug.Log("[MATCH] resolve end, busy cleared");
         busy = false;
     }
 }
