@@ -5299,7 +5299,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
       propertyPath: levels.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
       propertyPath: oddTileFace.image
@@ -5317,6 +5317,10 @@ PrefabInstance:
       propertyPath: 'levels.Array.data[1]'
       value: 
       objectReference: {fileID: 11400000, guid: 1a443e8179ead41d898c7307d8c50716, type: 2}
+    - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
+      propertyPath: 'levels.Array.data[2]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 219a4089261b47d4eabe2d01f97fae8d, type: 2}
     - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
       propertyPath: pairFaces.Array.data[0].name
       value: Car right
