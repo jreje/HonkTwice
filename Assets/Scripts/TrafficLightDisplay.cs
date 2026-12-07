@@ -58,8 +58,10 @@ public class TrafficLightDisplay : MonoBehaviour
             counter.text = remainingAtSolve.ToString();
         else if (grid.CurrentLevel == levelIndex)
             counter.text = Mathf.Max(0, controller.maxMistakes - controller.Mistakes).ToString();
-        else
+        else if (levelIndex >= 0 && levelIndex < grid.levels.Count)
             counter.text = grid.levels[levelIndex].maxMistakes.ToString();
+        else
+            counter.text = controller.maxMistakes.ToString();
     }
 
     // Call this if you let players restart from level 1.
