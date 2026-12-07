@@ -76,7 +76,7 @@ public class LaneProgression : MonoBehaviour
         if (initialPlaceDelay > 0f && placer != null)
         {
             yield return new WaitForSeconds(initialPlaceDelay);
-            placer.Place();
+            placer.Place(0);
         }
     }
 
@@ -164,8 +164,7 @@ public class LaneProgression : MonoBehaviour
         if (grid != null && level < grid.levels.Count)
         {
             ApplyLevelRules(level);
-            grid.LoadLevel(level);   // switch to the new level...
-            placer.Place();          // ...then place the grid in front of the player (Place reloads CurrentLevel)
+            placer.Place(level);   // replaces both LoadLevel and Place        
         }
         else
         {

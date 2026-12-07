@@ -5,7 +5,7 @@ using UnityEngine.Events;
 [RequireComponent(typeof(MemoryGrid))]
 public class MemoryGameController : MonoBehaviour
 {
-    public int maxMistakes = 3;
+    public int maxMistakes = 4;
     public float mismatchRevealTime = 1f;
     [Tooltip("On fail: reshuffle and let the player retry instead of ending.")]
     public bool reshuffleOnFail = true;

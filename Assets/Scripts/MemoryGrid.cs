@@ -28,8 +28,8 @@ public class MemoryGrid : MonoBehaviour
 
     [Header("Layout")]
     public GridTile tilePrefab;
-    [Min(1)] public int rows = 3;
-    [Min(1)] public int columns = 3;
+    [Min(1)] public int rows = 4;
+    [Min(1)] public int columns = 4;
     [Tooltip("Distance between tile centers, in meters.")]
     public float spacing = 0.25f;
     public bool buildOnStart = false;
