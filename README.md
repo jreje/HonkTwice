@@ -5,7 +5,7 @@ A VR matching game for Meta Quest where you identify matching cars by **how they
 **Team:** Grace, Lucy, Lauren, Julianne
 **Course:** COMP 590 (Final Project)
 
-> Demo video: _TODO: add link_
+> Demo video: https://youtu.be/n1TS_aFpUuw
 
 ---
 
