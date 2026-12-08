@@ -5546,7 +5546,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
       propertyPath: listenerDistance
-      value: 4
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
       propertyPath: oddTileFace.name
