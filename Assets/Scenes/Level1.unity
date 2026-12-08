@@ -5530,7 +5530,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 318235838493934809, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
       propertyPath: reshuffleOnFail
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3925445564189726076, guid: 0b04fb736f04d4b77966eab4b9e5dcfc, type: 3}
       propertyPath: rows
