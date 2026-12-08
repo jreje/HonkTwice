@@ -80,6 +80,7 @@ Assets/
   XR/            OpenXR / XR Management settings
   Plugins/       Android manifest
   Resources/     Meta XR runtime settings
+Documents/       Has the GDD
 Packages/        manifest.json (Meta XR SDK, OpenXR, URP, etc.)
 ProjectSettings/
 ```
@@ -93,9 +94,15 @@ ProjectSettings/
 
 ## Known Issues / Notes
 
-- _TODO: add as you find them._
+- the grid appears a little small due to the automated distance that it is rendered from the player
+- the player is automatically teleported to the next level, and has limited movement otherwise. Limiting the player's movement by level would be our next step for expanding this game
 
 ## Credits and Outside Resources
 
 - Meta XR SDK, Unity OpenXR, Unity URP
-- _TODO: list all third-party assets, sounds, and tutorials with links and licenses._
+- Cars, roads, buildings, traffic lights: ithappy Cartoon City Free
+- Honk, crosswalk beep, engine, bark, truck horn, whistle and ambience clips: Pixabay
+- Tile images: Free Images from Google
+- VR interaction and audio: Meta XR SDK, Unity OpenXR, URP
+
+
