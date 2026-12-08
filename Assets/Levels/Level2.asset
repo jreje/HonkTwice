@@ -29,7 +29,7 @@ MonoBehaviour:
     sound: {fileID: 8300000, guid: be7f5935b5da145d6b14ea451707e12d, type: 3}
     direction: 1
   - name: bluecarRight
-    image: {fileID: 2800000, guid: 5f1880e40c2254fb39a9f7604f623c7d, type: 3}
+    image: {fileID: 2800000, guid: 4b3f24db7aebe4063bf6b359ad8bc64f, type: 3}
     sound: {fileID: 8300000, guid: be7f5935b5da145d6b14ea451707e12d, type: 3}
     direction: 2
   - name: white carRight
@@ -40,14 +40,14 @@ MonoBehaviour:
     image: {fileID: 2800000, guid: 5f1880e40c2254fb39a9f7604f623c7d, type: 3}
     sound: {fileID: 8300000, guid: be7f5935b5da145d6b14ea451707e12d, type: 3}
     direction: 1
-  - name: truck
+  - name: truckRight
     image: {fileID: 2800000, guid: 1afe6399effb14f298030c863a7d1171, type: 3}
     sound: {fileID: 8300000, guid: 2df28befd78574db7a2268a4c19ad8b0, type: 3}
-    direction: 0
-  - name: truck
+    direction: 2
+  - name: truckLeft
     image: {fileID: 2800000, guid: 1afe6399effb14f298030c863a7d1171, type: 3}
     sound: {fileID: 8300000, guid: 2df28befd78574db7a2268a4c19ad8b0, type: 3}
-    direction: 0
+    direction: 1
   oddTileFace:
     name: Go
     image: {fileID: 2800000, guid: e407e06ffe52a4198a556046f4b1d2d1, type: 3}
