@@ -104,5 +104,6 @@ ProjectSettings/
 - Honk, crosswalk beep, engine, bark, truck horn, whistle and ambience clips: Pixabay
 - Tile images: Free Images from Google
 - VR interaction and audio: Meta XR SDK, Unity OpenXR, URP
+- Claude assistance for all scripts
 
 
